@@ -317,7 +317,7 @@ El proyecto cuenta con:
 
 ## 👨‍💻 Autor
 
-[**Daniel Alejandro Uncos Aciar**](https://daua-dev-portfolio.infinityfreeapp.com/)
+[**Daniel Alejandro Uncos Aciar**](https://dauadev.infinityfree.io/)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 
