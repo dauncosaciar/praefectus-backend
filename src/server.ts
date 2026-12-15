@@ -1,4 +1,4 @@
-import express from "express";
+import express, { Express } from "express";
 import dotenv from "dotenv";
 import morgan from "morgan";
 import swaggerUi from "swagger-ui-express";
@@ -19,7 +19,7 @@ dotenv.config({
 connectToDatabase();
 
 // Create express application
-const app = express();
+const app: Express = express();
 
 // Logging
 app.use(morgan("dev"));
