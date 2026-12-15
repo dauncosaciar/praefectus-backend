@@ -1,2 +1,7 @@
+allowBuilds:
+  '@scarf/scarf': true
+  bcrypt: true
+  mongodb-memory-server: true
+  unrs-resolver: true
 minimumReleaseAge: 1440
 pmOnFail: download
